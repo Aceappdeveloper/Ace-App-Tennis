@@ -1,2 +1,2 @@
-# Ace-App-Tennis
-First app Ace! for tennis and sports
+# Deuce-App-Tennis
+First app Deuce! for tennis and sports
